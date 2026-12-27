@@ -1,178 +1,39 @@
-<!-- ═══════════ HEADER BANNER ═══════════ -->
-<div align="center">
+# Yousuf Middya
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Yousuf&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Developer%20%E2%80%A2%20Learner%20%E2%80%A2%20Builder&descSize=20&descAlignY=58" width="100%" alt="banner"/>
+**Machine learning & backend development** · Kolkata, India · B.Tech CSE (AI & ML), Class of 2027
 
-<a href="https://github.com/Yousuf64-boop">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Yousuf+%F0%9F%91%8B;Turning+ideas+into+code+%F0%9F%92%BB;Learning+something+new+every+day+%F0%9F%9A%80;Open+to+collaboration+%F0%9F%A4%9D" alt="Typing SVG" />
-</a>
+I build Python APIs and test how models behave when the data changes. I’m interested in graduate roles in machine learning, data science and backend engineering.
 
-<br/>
+[Connect on LinkedIn](https://www.linkedin.com/in/yousufmidya/) · [Explore my ML portfolio](https://github.com/Yousuf64-boop/AI-ML-Engineering-Portfolio) · [Browse repositories](https://github.com/Yousuf64-boop?tab=repositories)
 
-<img src="https://komarev.com/ghpvc/?username=Yousuf64-boop&label=Profile+Views&color=8b5cf6&style=for-the-badge" alt="views"/>
-<img src="https://img.shields.io/github/followers/Yousuf64-boop?label=Followers&style=for-the-badge&logo=github&color=6d28d9" alt="followers"/>
-<img src="https://img.shields.io/github/stars/Yousuf64-boop?label=Stars&style=for-the-badge&logo=github&color=7c3aed" alt="stars"/>
+## Try an experiment
 
-</div>
-
-<br/>
-
-<!-- ═══════════ ABOUT ═══════════ -->
-## 👨‍💻 About Me
-
-```js
-const yousuf = {
-  location: "Kolkata, India 🇮🇳",
-
-  currentlyLearning: [
-    "Data Structures & Algorithms",
-    "Machine Learning & Deep Learning",
-    "Operating Systems, DBMS & Computer Networks",
-    "Advanced Computer Science for GATE 2027"
-  ],
-
-  currentlyBuilding: "Exploring AI/ML and full-stack development projects",
-
-  interests: [
-    "Artificial Intelligence & Machine Learning",
-    "Web Development",
-    "Open Source",
-    "Problem Solving",
-    "Competitive Programming",
-    "System Design"
-  ],
-
-  funFact: "A CS enthusiast who enjoys exploring how things work under the hood 🚀",
-
-  lookingFor: "Internships, open-source contributions, collaborations, research opportunities & exciting tech projects"
-};
-```
-
-<!-- ═══════════ TECH STACK ═══════════ -->
-## 🧰 Tech Stack
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=py,js,ts,html,css,java,cpp&theme=dark" alt="languages"/>
-
-**Frameworks & Tools**
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,tailwind,flask,git,github,vscode,figma&theme=dark" alt="tools"/>
-
-**Databases & Cloud**
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase,vercel&theme=dark" alt="db"/>
-
-</div>
-
-<!-- ═══════════ STATS ═══════════ -->
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Yousuf64-boop&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117" alt="stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yousuf64-boop&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0d1117" alt="top langs"/>
-
-<img src="https://streak-stats.demolab.com?user=Yousuf64-boop&theme=tokyonight&hide_border=true&background=0d1117" alt="streak"/>
-
-</div>
-
-<!-- ═══════════ ACTIVITY GRAPH ═══════════ -->
-## 📈 Contribution Activity
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Yousuf64-boop&bg_color=0d1117&color=a78bfa&line=8b5cf6&point=ffffff&area=true&area_color=8b5cf6&hide_border=true" alt="activity graph" width="100%"/>
-</div>
-
-<!-- ═══════════ SNAKE ═══════════ -->
-## 🐍 Contribution Snake
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yousuf64-boop/Yousuf64-boop/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yousuf64-boop/Yousuf64-boop/output/github-snake.svg" />
-  <img alt="snake animation" src="https://raw.githubusercontent.com/Yousuf64-boop/Yousuf64-boop/output/github-snake.svg" />
-</picture>
-</div>
-
-<!-- ═══════════ TROPHIES ═══════════ -->
-## 🏆 Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Yousuf64-boop&theme=onedark&no-frame=true&no-bg=true&margin-w=12&column=7" alt="trophies"/>
-</div>
-
-<!-- ═══════════ FEATURED PROJECTS ═══════════ -->
-## 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/Yousuf64-boop/Krishi-AI">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Yousuf64-boop&repo=Krishi-AI&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Krishi AI"/>
-</a>
-<a href="https://github.com/Yousuf64-boop/DevFlow">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Yousuf64-boop&repo=DevFlow&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="DevFlow"/>
-</a>
-<a href="https://github.com/Yousuf64-boop/India-Transport-Assistant">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Yousuf64-boop&repo=India-Transport-Assistant&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="India Transport Assistant"/>
-</a>
-
-</div>
-
-<!-- ═══════════ COLLAPSIBLE SECTIONS ═══════════ -->
-## 🎯 Goals & Roadmap
+A digit classifier runs twice on the same 360 images. Both runs produce identical predictions with **94.2% mean confidence**. The first run scores **95.3% accuracy**. The second scores **77.2%**. What changed?
 
 <details>
-<summary><b>📌 2026 goals (click to expand)</b></summary>
-<br/>
+<summary><strong>Reveal what happened in InkShift</strong></summary>
 
-- [x] Build my GitHub profile
-- [ ] Ship 3 real-world projects
-- [ ] Contribute to an open-source project
-- [ ] Learn a new framework
-- [ ] Get an internship / job offer
+The evaluator swapped the labels for 3 and 8. The model kept reading the digits the same way. Only the scoring changed. A dashboard tracking confidence alone would miss the error.
+
+[Inspect the benchmark](https://github.com/Yousuf64-boop/AI-ML-Engineering-Portfolio/blob/main/InkShift/docs/results.csv) or [download the offline demo](https://github.com/Yousuf64-boop/AI-ML-Engineering-Portfolio/archive/refs/heads/main.zip). Extract the ZIP and open `InkShift/docs/index.html`. Hide the labels and compare the swapped codes with a simulated scanner shift.
 
 </details>
 
-<details>
-<summary><b>📚 What I'm learning (click to expand)</b></summary>
-<br/>
+## Selected projects
 
-| Topic | Progress |
-|-------|----------|
-| Data Structures & Algorithms | ![](https://geps.dev/progress/60) |
-| Web Development | ![](https://geps.dev/progress/70) |
-| Git & Open Source | ![](https://geps.dev/progress/50) |
-
-</details>
+| Project | What to explore |
+| --- | --- |
+| **[KrishiAI](https://github.com/Yousuf64-boop/Krishi-AI)** <br> Python · Django REST Framework · React | Predict the crop with the most planted area using 34,344 historical records from 651 Indian districts. [See why accuracy fell from 81.07% to 70.95% on unseen districts.](https://github.com/Yousuf64-boop/Krishi-AI#model-results) |
+| **[InkShift](https://github.com/Yousuf64-boop/AI-ML-Engineering-Portfolio/tree/main/InkShift)** <br> scikit-learn · FastAPI | [Try a monitoring experiment](https://github.com/Yousuf64-boop/AI-ML-Engineering-Portfolio#try-the-demo-offline) and adjust the confidence threshold to see which errors reach users. |
+| **[DevFlow](https://github.com/Yousuf64-boop/DevFlow)** <br> TypeScript · Node.js · MySQL · Socket.IO | [Simulate a pull request](https://github.com/Yousuf64-boop/DevFlow#try-the-webhook-demo) and watch a task move across a shared Kanban board. |
+| **[Text-to-SQL Analyst](https://github.com/Yousuf64-boop/text2sql-analyst)** <br> Python · SQLite · Streamlit | Ask a question in English, inspect the generated SQL and [check the answers against reference queries](https://github.com/Yousuf64-boop/text2sql-analyst/blob/main/evaluate.py). |
+| **[India Transport Assistant](https://github.com/Yousuf64-boop/India-Transport-Assistant)** <br> React · TypeScript · Supabase | Compare routes through Indian cities. [Explore how the app handles missing data and unavailable providers.](https://github.com/Yousuf64-boop/India-Transport-Assistant#architecture) |
 
 <details>
-<summary><b>💡 Daily dev quote (click to expand)</b></summary>
-<br/>
+<summary><strong>What should a data assistant do when the database cannot answer?</strong></summary>
 
-<div align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="quote"/>
-</div>
+Try asking for the average age of customers in the Text-to-SQL sample database. The schema has no age field. Two of the 13 evaluation cases check that no data comes back for unanswerable questions. The other eleven compare query results with hand-written SQL.
+
+[Read the evaluation guide](https://github.com/Yousuf64-boop/text2sql-analyst#measure-accuracy)
 
 </details>
-
-<!-- ═══════════ SOCIALS ═══════════ -->
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/your-id"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://twitter.com/your-handle"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/></a>
-<a href="https://your-portfolio.com"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://instagram.com/your-handle"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-
-<br/><br/>
-
-⭐ *If you like my work, drop a star on my repos!* ⭐
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="footer"/>
-
-</div>
