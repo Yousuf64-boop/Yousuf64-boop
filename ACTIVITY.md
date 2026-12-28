@@ -2,6 +2,7 @@
 
 ## Recent commits
 
+- 2026-12-28 · [Yousuf64-boop · 4d815e8](https://github.com/Yousuf64-boop/Yousuf64-boop/commit/4d815e8302c3fe41f41f07324d4dd7eb28f856c2)
 - 2026-12-27 · [India-Transport-Assistant · c74344b](https://github.com/Yousuf64-boop/India-Transport-Assistant/commit/c74344b8b100d0e647724dac35104fc0b162d141)
 - 2026-12-27 · [Yousuf64-boop · e50bb20](https://github.com/Yousuf64-boop/Yousuf64-boop/commit/e50bb20579182310f4100ab5227e6221a20a2b65)
 - 2026-12-27 · [text2sql-analyst · c3f007d](https://github.com/Yousuf64-boop/text2sql-analyst/commit/c3f007d137b39e025f1cfecab8703e9e1c92be15)
@@ -9,7 +10,6 @@
 - 2026-12-27 · [DevFlow · e1ee11e](https://github.com/Yousuf64-boop/DevFlow/commit/e1ee11ef56d6147e2ae27b3f4913da3fc75418ea)
 - 2026-12-26 · [AI-ML-Engineering-Portfolio · 86a8dde](https://github.com/Yousuf64-boop/AI-ML-Engineering-Portfolio/commit/86a8dded1e618664f46628311503789909e20c90)
 - 2026-12-26 · [AI-ML-Engineering-Portfolio · 5832296](https://github.com/Yousuf64-boop/AI-ML-Engineering-Portfolio/commit/5832296c0626552181bd6553244656b12b502d52)
-- 2026-12-18 · [Krishi-AI · 49694c5](https://github.com/Yousuf64-boop/Krishi-AI/commit/49694c5b594c72694fd6b3abcde011d9057d141a)
 
 ## Most starred
 
@@ -19,7 +19,7 @@ No stars on original repositories yet.
 
 Repository | Last push (UTC) | Primary language | Stars
 ---|---|---|---:
-[Yousuf64-boop](https://github.com/Yousuf64-boop/Yousuf64-boop) | 2026-12-28 | — | 0
+[Yousuf64-boop](https://github.com/Yousuf64-boop/Yousuf64-boop) | 2026-12-28 | Python | 0
 [India-Transport-Assistant](https://github.com/Yousuf64-boop/India-Transport-Assistant) | 2026-12-27 | TypeScript | 0
 [text2sql-analyst](https://github.com/Yousuf64-boop/text2sql-analyst) | 2026-12-27 | Python | 0
 [DevFlow](https://github.com/Yousuf64-boop/DevFlow) | 2026-12-27 | TypeScript | 0
